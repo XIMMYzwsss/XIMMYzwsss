@@ -20,7 +20,13 @@
 
 I'm a solo developer who enjoys building software, experimenting with ideas and creating tools with clean interfaces and practical features.
 
-Most of my work revolves around **Lua scripting, Windows applications, music software, UI development and iOS projects**. I like building the complete experience, from the underlying functionality to the interface.
+I'm a **solo developer** who builds my projects independently and uses AI tools like **Cursor, Claude and ChatGPT** to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, but I choose the ideas, shape the features and build the projects.
+
+Most of my work revolves around **Lua scripting, Windows applications, music software, UI development and iOS projects**. I enjoy taking an idea from the first concept through to the finished experience.
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=700&color=FF5555&center=true&vCenter=true&width=650&height=35&lines=Independent+development;AI-assisted+workflow;Ideas+%E2%86%92+experiments+%E2%86%92+finished+software" alt="Animated development approach" />
+</p>
 
 ## What I work on
 
@@ -36,16 +42,23 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
 ## Tech stack
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2000&pause=600&color=F87171&center=true&vCenter=true&width=600&height=30&lines=Languages+%2B+frameworks;Tools+I+build+with;AI+tools+in+my+workflow" alt="Animated tech stack heading" />
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,lua,git,github,visualstudio,vscode&theme=dark" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Cursor-AI%20IDE-18181b?style=for-the-badge&logo=cursor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grok-Build%20IDE-18181b?style=for-the-badge&logo=x&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-AI%20Assistant-18181b?style=for-the-badge&logo=claude&logoColor=D97757" />
   <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=1900&pause=650&color=FF5555&center=true&vCenter=true&width=650&height=36&lines=Things+I've+built;Projects+in+progress;Made+one+idea+at+a+time" alt="Animated projects banner" />
+</p>
 
 ## Projects
 
@@ -111,6 +124,10 @@ A small repository containing JSON data.
 ---
 
 ## GitHub activity
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2100&pause=700&color=FF5555&center=true&vCenter=true&width=620&height=32&lines=Commits%2C+contributions+and+progress;Live+GitHub+activity" alt="Animated activity heading" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=XIMMYzwsss&theme=dark&hide_border=true&background=09090b&ring=ef4444&fire=ff6b6b&currStreakLabel=ff7777&sideLabels=cccccc&currStreakNum=ffffff&sideNums=ffffff&dates=888888" width="100%" alt="GitHub contribution streak" />
