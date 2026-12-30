@@ -1,6 +1,8 @@
 <div align="left">
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+<a href="https://github.com">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
 
 **Solo Developer** · Scripting, Web Environments & Modular Tools
 
@@ -37,8 +39,8 @@
 
 ### Activity & Stats
 <div align="left">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165em" src="https://vercel.app" alt="Top Languages" />
 </div>
 
 ---
