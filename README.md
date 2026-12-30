@@ -18,9 +18,9 @@
 
 ## About
 
-I'm a solo developer who enjoys building software, experimenting with ideas and creating tools with clean interfaces and practical features.
+I build software independently, experimenting with ideas and creating tools with clean interfaces and practical features.
 
-I'm a **solo developer** who builds my projects independently and uses AI tools like **Cursor, Claude and ChatGPT** to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, but I choose the ideas, shape the features and build the projects.
+I use AI tools like **Cursor, Claude and ChatGPT** to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, while I choose the ideas, shape the features and guide each project from concept to completion.
 
 Most of my work revolves around **Lua scripting, Windows applications, music software, UI development and iOS projects**. I enjoy taking an idea from the first concept through to the finished experience.
 
@@ -126,19 +126,11 @@ A small repository containing JSON data.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2100&pause=700&color=FF5555&center=true&vCenter=true&width=620&height=32&lines=Commits%2C+contributions+and+progress;Live+GitHub+activity" alt="Animated activity heading" />
+  <img src="https://gh-motion-card.vercel.app/api/github-motion?username=XIMMYzwsss&theme=dark-bg&shape=square&animation=wave&border_width=0&show_legend=true&hide_rank=true" width="100%" alt="Animated GitHub contribution wave" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=XIMMYzwsss&theme=dark&hide_border=true&background=09090b&ring=ef4444&fire=ff6b6b&currStreakLabel=ff7777&sideLabels=cccccc&currStreakNum=ffffff&sideNums=ffffff&dates=888888" width="100%" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=ff6666&line=dc2626&point=ffffff&area=true&area_color=7f1d1d&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XIMMYzwsss&theme=github_dark" width="100%" alt="GitHub profile contribution summary" />
+  <img src="https://gh-motion-card.vercel.app/api/github-motion?username=XIMMYzwsss&theme=dark-bg&shape=square&animation=matrix&border_width=0&hide_rank=true&hide_streaks=true" width="100%" alt="Animated GitHub contribution matrix" />
 </p>
 
 ## Setup
