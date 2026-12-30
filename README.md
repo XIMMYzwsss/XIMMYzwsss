@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/XIMMYzwsss"><img src="https://img.shields.io/badge/GitHub-XIMMYzwsss-18181b?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=XIMMYzwsss&style=for-the-badge&color=991b1b&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=XIMMYzwsss&base=250&style=for-the-badge&color=991b1b&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/badge/Focus-Software%20Development-991b1b?style=for-the-badge" />
 </p>
 
