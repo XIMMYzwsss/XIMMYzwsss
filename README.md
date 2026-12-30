@@ -114,7 +114,7 @@ A small repository containing JSON data.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=ffffff&line=dc2626&point=ff5555&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=ffffff&line=dc2626&point=ff5555&area=true&area_color=991b1b&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 ## Setup
