@@ -52,7 +52,6 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
 
 ### [VexoraPC](https://github.com/XIMMYzwsss/VexoraPC)
 
-A Windows music companion for Spotify and Deezer, featuring lyrics, audio visualizers, Discord Rich Presence, listening history, Dynamic Island mode, custom backgrounds and microphone routing.
 
 <p>
   <img src="https://img.shields.io/github/languages/top/XIMMYzwsss/VexoraPC?style=flat-square&color=dc2626" />
@@ -62,7 +61,6 @@ A Windows music companion for Spotify and Deezer, featuring lyrics, audio visual
 
 ### [Vexora iOS](https://github.com/XIMMYzwsss/VexoraIOS)
 
-An iOS Spotify-based project with a custom Liquid Glass redesign, lyrics, player improvements, Home and tab changes, and additional quality-of-life features.
 
 <p>
   <img src="https://img.shields.io/github/languages/top/XIMMYzwsss/VexoraIOS?style=flat-square&color=dc2626" />
@@ -72,7 +70,6 @@ An iOS Spotify-based project with a custom Liquid Glass redesign, lyrics, player
 
 ### [ZilkLib](https://github.com/XIMMYzwsss/ZilkLib)
 
-A Lua library project, built as a reusable base for scripting and development.
 
 <p>
   <img src="https://img.shields.io/github/languages/top/XIMMYzwsss/ZilkLib?style=flat-square&color=dc2626" />
@@ -82,7 +79,6 @@ A Lua library project, built as a reusable base for scripting and development.
 
 ### [Dex-Premium](https://github.com/XIMMYzwsss/Dex-Premium)
 
-A Lua-based scripting project with its main script stored in the repository.
 
 <p>
   <img src="https://img.shields.io/github/languages/top/XIMMYzwsss/Dex-Premium?style=flat-square&color=dc2626" />
@@ -92,7 +88,6 @@ A Lua-based scripting project with its main script stored in the repository.
 
 ### [HeavNexternal](https://github.com/XIMMYzwsss/HeavNexternal)
 
-A public repository for the HeavNexternal project.
 
 <p>
   <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/HeavNexternal?style=flat-square&label=monthly%20commits&color=dc2626" />
@@ -101,7 +96,6 @@ A public repository for the HeavNexternal project.
 
 ### [FAHHH](https://github.com/XIMMYzwsss/FAHHH)
 
-A small repository containing JSON data.
 
 <p>
   <img src="https://img.shields.io/github/languages/top/XIMMYzwsss/FAHHH?style=flat-square&color=dc2626" />
