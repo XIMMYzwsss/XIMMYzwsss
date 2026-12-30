@@ -1,12 +1,18 @@
 # Ximmy
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:211333,100:09090b&height=165&section=header&text=XIMMY&fontSize=54&fontColor=ffffff&fontAlignY=48&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%2F%20BUILDER&descAlignY=75&descSize=13" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,45:30134d,100:09090b&height=190&section=header&text=XIMMY&fontSize=58&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20BUILDER%20%7C%20CREATOR&descAlignY=68&descSize=14" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/XIMMYzwsss">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+software+and+useful+tools;Crafting+music+experiences;Lua+%7C+C%2B%2B+%7C+Python+%7C+Web;Always+working+on+the+next+idea..." alt="Animated introduction" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/XIMMYzwsss"><img src="https://img.shields.io/badge/GitHub-XIMMYzwsss-18181b?style=flat-square&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Building-Software%20%26%20Tools-8b5cf6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Software%20%26%20Tools-8b5cf6?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=XIMMYzwsss&style=flat-square&color=7c3aed&label=PROFILE+VIEWS" />
 </p>
 
@@ -39,7 +45,7 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
 
 ## Projects
 
-These are the **public repositories** currently on my GitHub account. Commit totals below are based on the repository commit history retrieved for this profile. The API lookup returns up to 100 commits per repository, so entries marked 100+ have at least 100 returned commits.
+All six public project repositories from my account are listed below. Commit totals are the number of commits returned by GitHub's repository history lookup. The lookup returned up to 100 commits, so **100+** means at least 100 were returned.
 
 ### [VexoraPC](https://github.com/XIMMYzwsss/VexoraPC)
 
@@ -48,7 +54,7 @@ A Windows music companion for Spotify and Deezer, featuring lyrics, audio visual
 <p>
   <img src="https://img.shields.io/badge/Language-CSS-8b5cf6?style=flat-square&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Commits-15-18181b?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/VexoraPC?style=flat-square&label=monthly%20commits&color=8b5cf6" />
+  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/VexoraPC?style=flat-square&label=commits%20per%20month&color=8b5cf6" />
 </p>
 
 ### [Vexora iOS](https://github.com/XIMMYzwsss/VexoraIOS)
@@ -58,7 +64,7 @@ An iOS Spotify-based project with a custom Liquid Glass redesign, lyrics, player
 <p>
   <img src="https://img.shields.io/badge/Language-Objective--C-8b5cf6?style=flat-square&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/Commits-100%2B-18181b?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/VexoraIOS?style=flat-square&label=monthly%20commits&color=8b5cf6" />
+  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/VexoraIOS?style=flat-square&label=commits%20per%20month&color=8b5cf6" />
 </p>
 
 ### [ZilkLib](https://github.com/XIMMYzwsss/ZilkLib)
@@ -68,26 +74,26 @@ A Lua library project, built as a reusable base for scripting and development.
 <p>
   <img src="https://img.shields.io/badge/Language-Lua-8b5cf6?style=flat-square&logo=lua&logoColor=white" />
   <img src="https://img.shields.io/badge/Commits-100%2B-18181b?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/ZilkLib?style=flat-square&label=monthly%20commits&color=8b5cf6" />
+  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/ZilkLib?style=flat-square&label=commits%20per%20month&color=8b5cf6" />
 </p>
 
 ### [Dex-Premium](https://github.com/XIMMYzwsss/Dex-Premium)
 
-A large Lua-based scripting project, with its main script stored in the repository.
+A Lua-based scripting project with its main script stored in the repository.
 
 <p>
   <img src="https://img.shields.io/badge/Language-Lua-8b5cf6?style=flat-square&logo=lua&logoColor=white" />
   <img src="https://img.shields.io/badge/Commits-3-18181b?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/Dex-Premium?style=flat-square&label=monthly%20commits&color=8b5cf6" />
+  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/Dex-Premium?style=flat-square&label=commits%20per%20month&color=8b5cf6" />
 </p>
 
 ### [HeavNexternal](https://github.com/XIMMYzwsss/HeavNexternal)
 
-A public project repository. No project description or source files are currently published in the repository.
+A public repository. It currently has no published source files or project description.
 
 <p>
   <img src="https://img.shields.io/badge/Commits-6-18181b?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/HeavNexternal?style=flat-square&label=monthly%20commits&color=8b5cf6" />
+  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/HeavNexternal?style=flat-square&label=commits%20per%20month&color=8b5cf6" />
 </p>
 
 ### [FAHHH](https://github.com/XIMMYzwsss/FAHHH)
@@ -97,7 +103,7 @@ A small repository containing a JSON data file.
 <p>
   <img src="https://img.shields.io/badge/Format-JSON-8b5cf6?style=flat-square&logo=json&logoColor=white" />
   <img src="https://img.shields.io/badge/Commits-3-18181b?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/FAHHH?style=flat-square&label=monthly%20commits&color=8b5cf6" />
+  <img src="https://img.shields.io/github/commit-activity/m/XIMMYzwsss/FAHHH?style=flat-square&label=commits%20per%20month&color=8b5cf6" />
 </p>
 
 ---
@@ -105,15 +111,15 @@ A small repository containing a JSON data file.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=XIMMYzwsss&show_icons=true&hide_border=true&bg_color=09090b&title_color=a78bfa&icon_color=8b5cf6&text_color=c4c4cc&rank_icon=github" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=XIMMYzwsss&theme=transparent&hide_border=true&background=09090b&ring=8b5cf6&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=c4c4cc&currStreakNum=ffffff&sideNums=ffffff&dates=8585a0" width="100%" alt="GitHub contribution streak and commit statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=XIMMYzwsss&bg_color=09090b&color=c4b5fd&line=8b5cf6&point=c4b5fd&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XIMMYzwsss&theme=github_dark" width="100%" alt="GitHub contribution summary by day and month" />
 </p>
 
 <p align="center">
-  <sub>Contribution activity is based on GitHub's contribution data. Per-project monthly commit badges are fetched live from GitHub.</sub>
+  <sub>Streaks show contribution days and current/longest streaks. The summary card shows contribution activity across the year. Project badges show each repository's monthly commit activity.</sub>
 </p>
 
 ## Setup
@@ -130,5 +136,6 @@ A small repository containing a JSON data file.
 ---
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:30134d,100:09090b&height=110&section=footer&animation=fadeIn" width="100%" />
   <sub>Built by Ximmy · Always working on something new.</sub>
 </p>
