@@ -1,24 +1,58 @@
-# Hi there, I'm XimmyXimz (@XIMMYzwsss)
+<div align="left">
 
-Welcome to my GitHub profile. I'm a solo developer focused on scripting, web environments, and creating tools.
+[![Typing SVG](https://demolab.com)](https://git.io)
+
+**Solo Developer** · Scripting, Web Environments & Modular Tools
+
+[![GitHub](https://shields.io)](https://github.com)
+
+</div>
 
 ---
 
-### What I Do
-* Software and Scripting: Developing tools, automating workflows, and building modular systems, especially using Lua.
-* Web Development: Crafting responsive front-ends and cloud integrations using HTML, CSS, and modern web tech.
-* Open Source: Building publicly accessible, optimized code libraries like ZilkLib and Dex-Premium.
+### Focus
+* **Scripting & Automation** — Building lightweight utilities, workflow automation, and modular systems with a focus on **Lua**.
+* **Web Environments** — Developing responsive interfaces and cloud-connected web tools using **HTML, CSS, and modern web tech**.
+* **Open Source Libraries** — Creating clean, performance-optimized, and accessible codebases for the community.
 
 ---
 
-### My PC Specs
-Here is the hardware powering my development environment:
+### Featured Projects
+
+| Project | Description | Focus |
+| :--- | :--- | :--- |
+| **[ZilkLib](https://github.com)** | Optimized, publicly accessible code library built for modularity and performance. | `Library` `Lua` |
+| **[Dex-Premium](https://github.com)** | Enhanced scripting and environment tooling designed for streamlined workflows. | `Tooling` `Scripting` |
+
+---
+
+### Tech Stack
+![Lua](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Git](https://shields.io)
+
+---
+
+### Activity & Stats
+<div align="left">
+  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" />
+</div>
+
+---
+
+<details>
+<summary><b>Workstation Specs</b></summary>
+<br>
 
 | Component | Specification |
 | :--- | :--- |
-| Processor (CPU) | AMD Ryzen 5 5500 |
-| Graphics Card (GPU) | NVIDIA GeForce RTX 2070 SUPER |
-| Memory (RAM) | 32 GB |
-| Storage (System C:) | 952 GB |
-| Operating System | Microsoft Windows 11 Pro |
-| Display Resolution | 1440 x 1080 |
+| **CPU** | AMD Ryzen 7 5800X3D (8-Core, 96MB L3 Cache) |
+| **GPU** | NVIDIA GeForce RTX 2070 SUPER |
+| **RAM** | 32 GB |
+| **Storage** | 952 GB NVMe/SSD |
+| **OS** | Windows 11 Pro |
+
+</details>
