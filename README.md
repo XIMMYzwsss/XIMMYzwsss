@@ -39,11 +39,9 @@ My work ranges from custom desktop applications and system utilities to web deve
 
 ### Projects
 
-Some of the projects and development areas I'm working on:
-
 | Project | Description |
 | :--- | :--- |
-| [Vexora](https://github.com/XIMMYzwsss/VexoraIOS) | Music player experience for iOS |
+| [Vexora iOS](https://github.com/XIMMYzwsss/VexoraIOS) | Music player experience for iOS |
 | [VexoraPC](https://github.com/XIMMYzwsss/VexoraPC) | Desktop music player and visual experience |
 | ZilkLib | Lua library and development utilities |
 | Dex-Premium | Lua scripting project |
@@ -59,15 +57,18 @@ Some of the projects and development areas I'm working on:
 | OS | Windows 11 Pro |
 | Display | 1440 × 1080 |
 
-### GitHub Activity
+---
+
+### GitHub Commit Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=XIMMYzwsss&show_icons=true&hide_border=true&bg_color=09090b&title_color=a78bfa&icon_color=8b5cf6&text_color=c4c4cc&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XIMMYzwsss&layout=compact&hide_border=true&bg_color=09090b&title_color=a78bfa&text_color=c4c4cc" height="165" />
+  <a href="https://github.com/XIMMYzwsss">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=XIMMYzwsss&bg_color=09090b&color=c4b5fd&line=8b5cf6&point=c4b5fd&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&hide_border=true" width="100%" />
+  <sub>Live contribution data from GitHub · Updated by the graph service</sub>
 </p>
 
 ---
