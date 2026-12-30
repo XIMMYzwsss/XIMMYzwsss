@@ -4,9 +4,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,25:3b0808,55:991b1b,100:09090b&height=220&section=header&text=XIMMY&fontSize=66&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20CREATOR&descAlignY=62&descSize=15" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=500&color=FF5555&center=true&vCenter=true&width=760&height=55&lines=Building+software+from+the+ground+up;Desktop+apps+%2F+iOS+%2F+web+%2F+Lua;Turning+ideas+into+working+projects;Always+experimenting+with+something+new" alt="Animated developer intro" />
-</p>
 
 <p align="center">
   <a href="https://github.com/XIMMYzwsss"><img src="https://img.shields.io/badge/GitHub-XIMMYzwsss-18181b?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -24,9 +21,6 @@ I use AI tools like **Cursor, Claude and ChatGPT** to help with brainstorming, d
 
 Most of my work revolves around **Lua scripting, Windows applications, music software, UI development and iOS projects**. I enjoy taking an idea from the first concept through to the finished experience.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=700&color=FF5555&center=true&vCenter=true&width=650&height=35&lines=Independent+development;AI-assisted+workflow;Ideas+%E2%86%92+experiments+%E2%86%92+finished+software" alt="Animated development approach" />
-</p>
 
 ## What I work on
 
@@ -41,9 +35,6 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
 
 ## Tech stack
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2000&pause=600&color=F87171&center=true&vCenter=true&width=600&height=30&lines=Languages+%2B+frameworks;Tools+I+build+with;AI+tools+in+my+workflow" alt="Animated tech stack heading" />
-</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,lua,git,github,visualstudio,vscode&theme=dark" />
@@ -56,9 +47,6 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=1900&pause=650&color=FF5555&center=true&vCenter=true&width=650&height=36&lines=Things+I've+built;Projects+in+progress;Made+one+idea+at+a+time" alt="Animated projects banner" />
-</p>
 
 ## Projects
 
@@ -126,11 +114,7 @@ A small repository containing JSON data.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://gh-motion-card.vercel.app/api/github-motion?username=XIMMYzwsss&theme=dark-bg&shape=square&animation=wave&border_width=0&show_legend=true&hide_rank=true" width="100%" alt="Animated GitHub contribution wave" />
-</p>
-
-<p align="center">
-  <img src="https://gh-motion-card.vercel.app/api/github-motion?username=XIMMYzwsss&theme=dark-bg&shape=square&animation=matrix&border_width=0&hide_rank=true&hide_streaks=true" width="100%" alt="Animated GitHub contribution matrix" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=ffffff&line=dc2626&point=ff5555&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 ## Setup
