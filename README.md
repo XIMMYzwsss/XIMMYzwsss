@@ -36,21 +36,20 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css&theme=dark" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/luau/luau-original.svg" width="48" height="48" alt="Luau" />
-  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css&theme=dark" height="48" />
+  <img src="https://101icons.com/cdn/devicon/luau.svg" width="48" height="48" alt="Luau" />
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" height="48" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Cursor-AI%20IDE-18181b?style=for-the-badge&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-AI%20Assistant-18181b?style=for-the-badge&logo=claude&logoColor=D97757" />
-  <a href="https://chatgpt.com"><img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logoColor=white&logoWidth=20" /></a>
+  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge" />
 </p>
 <p align="center">
-  <a href="https://chatgpt.com"><img src="https://chatgpt.com/favicon.ico" width="20" height="20" alt="ChatGPT logo" /></a>
-  <a href="https://antigravity.google"><img src="https://antigravity.google/assets/brand/press/antigravity-symbol-full-color.png" width="20" height="20" alt="Google Antigravity logo" /></a>
+  <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="20" height="20" alt="OpenAI logo" />
+  <img src="https://antigravity.google/assets/brand/press/antigravity-symbol-full-color.png" width="20" height="20" alt="Google Antigravity logo" />
 </p>
-
 ---
 
 
