@@ -37,13 +37,14 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,lua,git,github,visualstudio,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,luau,git,github,visualstudio,vscode&theme=dark" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Luau-Scripting-18181b?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cursor-AI%20IDE-18181b?style=for-the-badge&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-AI%20Assistant-18181b?style=for-the-badge&logo=claude&logoColor=D97757" />
-  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://cdn.simpleicons.org/openai/white" height="16" alt="OpenAI logo" />
+  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge" />
+  <img src="https://antigravity.google/assets/image/antigravity-logo.png" height="16" alt="Google Antigravity logo" />
   <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge" />
 </p>
 
