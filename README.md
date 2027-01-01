@@ -43,11 +43,11 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 <p align="center">
   <img src="https://img.shields.io/badge/Cursor-AI%20IDE-18181b?style=for-the-badge&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-AI%20Assistant-18181b?style=for-the-badge&logo=claude&logoColor=D97757" />
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF" height="18" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge" />
-  <img src="https://antigravity.google/assets/brand/logos/antigravity-symbol-full-color.svg" height="18" alt="Google Antigravity" />
-  <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge" />
-</p>
+  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logo=openai&logoColor=white" />
+  <span>
+    <img src="https://antigravity.google/assets/brand/logos/antigravity-symbol-full-color.svg" height="18" alt="Google Antigravity" />
+    <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge" />
+  </span>
 ---
 
 
