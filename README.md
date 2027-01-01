@@ -50,8 +50,8 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 ## Roblox executors
 
 <p align="center">
-  <a href="https://volt.rs"><img src="https://www.google.com/s2/favicons?domain=volt.rs&sz=128" width="48" height="48" alt="Volt" title="Volt" /></a>
-  <a href="https://www.potassium.pro"><img src="https://www.google.com/s2/favicons?domain=potassium.pro&sz=128" width="48" height="48" alt="Potassium" title="Potassium" /></a>
+  <a href="https://volt.rs"><img src="assets/volt.png" width="48" height="48" alt="Volt" title="Volt" /></a>
+  <a href="https://www.potassium.pro"><img src="assets/potassium.png" width="48" height="48" alt="Potassium" title="Potassium" /></a>
 </p>
 
 ### [Vexora iOS](https://github.com/XIMMYzwsss/VexoraIOS)
