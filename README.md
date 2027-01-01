@@ -1,5 +1,3 @@
-<h1 align="center">XIMMY</h1>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,25:3b0808,55:991b1b,100:09090b&height=220&section=header&text=XIMMY&fontSize=66&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" />
 </p>
