@@ -47,11 +47,17 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGhlaWdodD0iMjQiIHN0eWxlPSJmbGV4Om5vbmU7bGluZS1oZWlnaHQ6MSIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkFudGlncmF2aXR5PC90aXRsZT48cGF0aCBkPSJNMjEuNzUxIDIyLjYwN2MxLjM0IDEuMDA1IDMuMzUuMzM1IDEuNTA4LTEuNTA4QzE3LjczIDE1Ljc0IDE4LjkwNCAxIDEyLjAzNyAxIDUuMTcgMSA2LjM0MiAxNS43NC44MTUgMjEuMWMtMi4wMSAyLjAwOS4xNjcgMi41MTEgMS41MDcgMS41MDYgNS4xOTItMy41MTcgNC44NTctOS43MTQgOS43MTUtOS43MTQgNC44NTcgMCA0LjUyMiA2LjE5NyA5LjcxNCA5LjcxNXoiPjwvcGF0aD48L3N2Zz4%3D" alt="Google Antigravity" />
 </p>
 
-## Roblox executors
+## Executors in rotation
 
 <p align="center">
+  <b>Main</b><br>
+  <a href="https://www.potassium.pro"><img src="assets/potassium.png" width="64" height="64" alt="Potassium" title="Potassium" /></a>
+</p>
+
+<p align="center">
+  <b>Backup</b><br>
   <a href="https://volt.rs"><img src="assets/volt.png" width="48" height="48" alt="Volt" title="Volt" /></a>
-  <a href="https://www.potassium.pro"><img src="assets/potassium.png" width="48" height="48" alt="Potassium" title="Potassium" /></a>
+  <a href="https://getlynx.gg"><img src="assets/lynx.png" width="48" height="48" alt="Lynx" title="Lynx" /></a>
 </p>
 
 ### [Vexora iOS](https://github.com/XIMMYzwsss/VexoraIOS)
