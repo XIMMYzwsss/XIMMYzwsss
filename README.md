@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,25:3b0808,55:991b1b,100:09090b&height=220&section=header&text=XIMMY&fontSize=66&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3b0808,55:991b1b,100:000000&height=220&section=header&text=XIMMY&fontSize=66&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" />
 </p>
 
 <p align="center">
@@ -8,44 +8,12 @@
   <img src="https://img.shields.io/badge/Focus-Software%20Development-991b1b?style=for-the-badge" />
 </p>
 
-<p align="center"><a href="https://ximmyzwsss.github.io/XIMMYzwsss/">View my full profile</a></p>
 
----
+<p align="center"><img src="assets/about.svg" width="100%" alt="About: I build software independently, experimenting with ideas and creating tools with clean interfaces and practical features. I use AI tools like Cursor, Claude, ChatGPT and Google Antigravity to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, while I choose the ideas, shape the features and guide each project from concept to completion. Most of my work revolves around Lua and Luau scripting, Windows applications, music software, UI development and iOS projects. I enjoy taking an idea from the first concept through to the finished experience." /></p>
 
-<h2 align="center">About</h2>
+<p align="center"><img src="assets/work.svg" width="100%" alt="What I Work On" /></p>
 
-<p align="center">
-  I build software independently, experimenting with ideas and creating tools with clean interfaces and practical features.
-</p>
-
-<p align="center">
-  I use AI tools like <b>Cursor, Claude, ChatGPT and Google Antigravity</b> to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, while I choose the ideas, shape the features and guide each project from concept to completion.
-</p>
-
-<p align="center">
-  Most of my work revolves around <b>Lua and Luau scripting, Windows applications, music software, UI development and iOS projects</b>. I enjoy taking an idea from the first concept through to the finished experience.
-</p>
-
----
-
-<h2 align="center">What I Work On</h2>
-
-<div align="center">
-
-| Area | Focus |
-| :---: | :---: |
-| Desktop software | Windows applications, utilities and system tools |
-| Music software | Players, lyrics, visualizers and audio features |
-| iOS development | App customization, interfaces and quality-of-life features |
-| Scripting | Lua and Luau projects, libraries and automation |
-| Web development | HTML, CSS, JavaScript and interactive interfaces |
-| UI / UX | Dark interfaces, custom components and animations |
-
-</div>
-
----
-
-<h2 align="center">Tech Stack</h2>
+<p align="center"><img src="assets/tech.svg" width="100%" alt="Tech Stack" /></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,lua&theme=dark" height="48" />
@@ -60,9 +28,7 @@
   <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGhlaWdodD0iMjQiIHN0eWxlPSJmbGV4Om5vbmU7bGluZS1oZWlnaHQ6MSIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkFudGlncmF2aXR5PC90aXRsZT48cGF0aCBkPSJNMjEuNzUxIDIyLjYwN2MxLjM0IDEuMDA1IDMuMzUuMzM1IDEuNTA4LTEuNTA4QzE3LjczIDE1Ljc0IDE4LjkwNCAxIDEyLjAzNyAxIDUuMTcgMSA2LjM0MiAxNS43NC44MTUgMjEuMWMtMi4wMSAyLjAwOS4xNjcgMi41MTEgMS41MDcgMS41MDYgNS4xOTItMy41MTcgNC44NTctOS43MTQgOS43MTUtOS43MTQgNC44NTcgMCA0LjUyMiA2LjE5NyA5LjcxNCA5LjcxNXoiPjwvcGF0aD48L3N2Zz4%3D" alt="Google Antigravity" />
 </p>
 
----
-
-<h2 align="center">Roblox Executors I Use</h2>
+<p align="center"><img src="assets/executors.svg" width="100%" alt="Roblox Executors I Use" /></p>
 
 <p align="center">
   <b>Main</b><br>
@@ -75,9 +41,7 @@
   <a href="https://getlynx.gg"><img src="assets/lynx.png" width="48" height="48" alt="Lynx" title="Lynx" /></a>
 </p>
 
----
-
-<h2 align="center">Projects</h2>
+<p align="center"><img src="assets/projects.svg" width="100%" alt="Projects" /></p>
 
 <h3 align="center"><a href="https://github.com/XIMMYzwsss/VexoraIOS">Vexora iOS</a></h3>
 
@@ -118,31 +82,14 @@
   <img src="https://img.shields.io/github/last-commit/XIMMYzwsss/FAHHH?style=flat-square&color=991b1b" />
 </p>
 
----
-
-<h2 align="center">GitHub Activity</h2>
+<p align="center"><img src="assets/activity.svg" width="100%" alt="GitHub Activity" /></p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=ffffff&line=dc2626&point=ff5555&area=true&area_color=991b1b&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=000000&color=ffffff&line=dc2626&point=ff5555&area=true&area_color=991b1b&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
----
-
-<h2 align="center">Setup</h2>
-
-<div align="center">
-
-| Component | Specification |
-| :---: | :---: |
-| CPU | AMD Ryzen 7 5800X3D |
-| GPU | NVIDIA GeForce RTX 2070 SUPER |
-| RAM | 32 GB |
-| Storage | 952 GB |
-| OS | Windows 11 Pro |
-| Display | 1440 × 1080 |
-
-</div>
+<p align="center"><img src="assets/setup.svg" width="100%" alt="Setup" /></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,45:7f1d1d,75:dc2626,100:09090b&height=150&section=footer&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:7f1d1d,75:dc2626,100:000000&height=150&section=footer&animation=twinkling" width="100%" />
 </p>
