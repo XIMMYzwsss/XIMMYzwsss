@@ -37,18 +37,14 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css&theme=dark" height="48" />
-  <img src="https://101icons.com/cdn/devicon/luau.svg" width="48" height="48" alt="Luau" />
+  <img src="https://raw.githubusercontent.com/luau-lang/site/master/logo.svg" width="48" height="48" alt="Luau" />
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" height="48" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Cursor-AI%20IDE-18181b?style=for-the-badge&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-AI%20Assistant-18181b?style=for-the-badge&logo=claude&logoColor=D97757" />
   <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge" />
-</p>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="20" height="20" alt="OpenAI logo" />
-  <img src="https://antigravity.google/assets/brand/press/antigravity-symbol-full-color.png" width="20" height="20" alt="Google Antigravity logo" />
+  <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 ---
 
