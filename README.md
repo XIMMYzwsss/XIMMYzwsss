@@ -17,9 +17,9 @@
 
 I build software independently, experimenting with ideas and creating tools with clean interfaces and practical features.
 
-I use AI tools like **Cursor, Claude and ChatGPT** to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, while I choose the ideas, shape the features and guide each project from concept to completion.
+I use AI tools like **Cursor, Claude, ChatGPT and Google Antigravity** to help with brainstorming, debugging, learning and speeding up development. AI is part of my workflow, while I choose the ideas, shape the features and guide each project from concept to completion.
 
-Most of my work revolves around **Lua scripting, Windows applications, music software, UI development and iOS projects**. I enjoy taking an idea from the first concept through to the finished experience.
+Most of my work revolves around **Lua and Luau scripting, Windows applications, music software, UI development and iOS projects**. I enjoy taking an idea from the first concept through to the finished experience.
 
 
 ## What I work on
@@ -29,7 +29,7 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
 | Desktop software | Windows applications, utilities and system tools |
 | Music software | Players, lyrics, visualizers and audio features |
 | iOS development | App customization, interfaces and quality-of-life features |
-| Scripting | Lua projects, libraries and automation |
+| Scripting | Lua and Luau projects, libraries and automation |
 | Web development | HTML, CSS, JavaScript and interactive interfaces |
 | UI / UX | Dark interfaces, custom components and animations |
 
@@ -40,9 +40,11 @@ Most of my work revolves around **Lua scripting, Windows applications, music sof
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,lua,git,github,visualstudio,vscode&theme=dark" />
 </p>
 <p align="center">
+  <img src="https://img.shields.io/badge/Luau-Scripting-18181b?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cursor-AI%20IDE-18181b?style=for-the-badge&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-AI%20Assistant-18181b?style=for-the-badge&logo=claude&logoColor=D97757" />
   <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-18181b?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge" />
 </p>
 
 ---
