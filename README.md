@@ -1,4 +1,4 @@
-# XIMMY
+<h1 align="center">XIMMY</h1>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,25:3b0808,55:991b1b,100:09090b&height=220&section=header&text=XIMMY&fontSize=66&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" />
@@ -13,7 +13,7 @@
 
 ---
 
-## About
+<h2 align="center">About</h2>
 
 I build software independently, experimenting with ideas and creating tools with clean interfaces and practical features.
 
@@ -22,7 +22,7 @@ I use AI tools like **Cursor, Claude, ChatGPT and Google Antigravity** to help w
 Most of my work revolves around **Lua and Luau scripting, Windows applications, music software, UI development and iOS projects**. I enjoy taking an idea from the first concept through to the finished experience.
 
 
-## What I work on
+<h2 align="center">What I Work On</h2>
 
 | Area | Focus |
 | :--- | :--- |
@@ -33,7 +33,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 | Web development | HTML, CSS, JavaScript and interactive interfaces |
 | UI / UX | Dark interfaces, custom components and animations |
 
-## Tech stack
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,lua&theme=dark" height="48" />
@@ -47,7 +47,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20IDE-18181b?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGhlaWdodD0iMjQiIHN0eWxlPSJmbGV4Om5vbmU7bGluZS1oZWlnaHQ6MSIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkFudGlncmF2aXR5PC90aXRsZT48cGF0aCBkPSJNMjEuNzUxIDIyLjYwN2MxLjM0IDEuMDA1IDMuMzUuMzM1IDEuNTA4LTEuNTA4QzE3LjczIDE1Ljc0IDE4LjkwNCAxIDEyLjAzNyAxIDUuMTcgMSA2LjM0MiAxNS43NC44MTUgMjEuMWMtMi4wMSAyLjAwOS4xNjcgMi41MTEgMS41MDcgMS41MDYgNS4xOTItMy41MTcgNC44NTctOS43MTQgOS43MTUtOS43MTQgNC44NTcgMCA0LjUyMiA2LjE5NyA5LjcxNCA5LjcxNXoiPjwvcGF0aD48L3N2Zz4%3D" alt="Google Antigravity" />
 </p>
 
-<h2 align="center">Roblox executors I use</h2>
+<h2 align="center">Roblox Executors I Use</h2>
 
 <p align="center">
   <b>Main</b><br>
@@ -60,7 +60,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <a href="https://getlynx.gg"><img src="assets/lynx.png" width="48" height="48" alt="Lynx" title="Lynx" /></a>
 </p>
 
-### [Vexora iOS](https://github.com/XIMMYzwsss/VexoraIOS)
+<h3 align="center"><a href="https://github.com/XIMMYzwsss/VexoraIOS">Vexora iOS</a></h3>
 
 
 <p>
@@ -69,7 +69,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <img src="https://img.shields.io/github/last-commit/XIMMYzwsss/VexoraIOS?style=flat-square&color=991b1b" />
 </p>
 
-### [ZilkLib](https://github.com/XIMMYzwsss/ZilkLib)
+<h3 align="center"><a href="https://github.com/XIMMYzwsss/ZilkLib">ZilkLib</a></h3>
 
 
 <p>
@@ -78,7 +78,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <img src="https://img.shields.io/github/last-commit/XIMMYzwsss/ZilkLib?style=flat-square&color=991b1b" />
 </p>
 
-### [Dex-Premium](https://github.com/XIMMYzwsss/Dex-Premium)
+<h3 align="center"><a href="https://github.com/XIMMYzwsss/Dex-Premium">Dex-Premium</a></h3>
 
 
 <p>
@@ -87,7 +87,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <img src="https://img.shields.io/github/last-commit/XIMMYzwsss/Dex-Premium?style=flat-square&color=991b1b" />
 </p>
 
-### [HeavNexternal](https://github.com/XIMMYzwsss/HeavNexternal)
+<h3 align="center"><a href="https://github.com/XIMMYzwsss/HeavNexternal">HeavNexternal</a></h3>
 
 
 <p>
@@ -95,7 +95,7 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
   <img src="https://img.shields.io/github/last-commit/XIMMYzwsss/HeavNexternal?style=flat-square&color=991b1b" />
 </p>
 
-### [FAHHH](https://github.com/XIMMYzwsss/FAHHH)
+<h3 align="center"><a href="https://github.com/XIMMYzwsss/FAHHH">FAHHH</a></h3>
 
 
 <p>
@@ -106,13 +106,13 @@ Most of my work revolves around **Lua and Luau scripting, Windows applications, 
 
 ---
 
-## GitHub activity
+<h2 align="center">GitHub Activity</h2>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=XIMMYzwsss&bg_color=09090b&color=ffffff&line=dc2626&point=ff5555&area=true&area_color=991b1b&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
-## Setup
+<h2 align="center">Setup</h2>
 
 | Component | Specification |
 | :--- | :--- |
