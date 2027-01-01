@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/Focus-Software%20Development-991b1b?style=for-the-badge" />
 </p>
 
+<p align="center"><a href="https://ximmyzwsss.github.io/XIMMYzwsss/">View my full profile</a></p>
+
 ---
 
 <h2 align="center">About</h2>
